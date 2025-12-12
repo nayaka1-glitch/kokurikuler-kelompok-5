@@ -1,0 +1,194 @@
+/* Reset dan Font */
+body {
+    font-family: 'Georgia', serif; /* Font yang lebih klasik dan berbudaya */
+    background-color: #FAFAFA; /* Putih bersih */
+    color: #333;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #B0855A; /* Coklat Tanah/Etnik */
+    color: white;
+    padding: 25px 0;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    margin-bottom: 5px;
+    font-size: 2.5em;
+}
+
+main {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Kontrol Kontainer */
+.controls-container {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08); /* Shadow yang lembut */
+    margin-bottom: 30px;
+}
+
+.controls-container h3 {
+    color: #4CAF50; /* Hijau Segar */
+    margin-top: 10px;
+    border-bottom: 2px solid #EEE;
+    padding-bottom: 5px;
+}
+
+/* Search Bar */
+.search-bar {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#searchInput {
+    flex-grow: 1;
+    padding: 12px;
+    border: 1px solid #B0855A; /* Border Coklat Tanah */
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.search-bar button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.search-bar button:hover {
+    background-color: #45a049;
+}
+
+/* Filters */
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    align-items: center;
+}
+
+.filters label {
+    font-weight: bold;
+    color: #333;
+}
+
+.filters select {
+    padding: 10px;
+    border: 1px solid #CCC;
+    border-radius: 4px;
+    min-width: 180px;
+    background-color: #FFF;
+}
+
+.filters select:disabled {
+    background-color: #EFEFEF; /* Abu-abu untuk filter non-aktif */
+    color: #999;
+}
+
+/* Culture Grid */
+.culture-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    padding-top: 10px;
+}
+
+.culture-card {
+    background: white;
+    border: 1px solid #DDAA77; /* Border etnik */
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.culture-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Card Header */
+.card-header {
+    background-color: #F7E7D4; /* Krem lembut */
+    padding: 18px;
+    min-height: 90px;
+}
+
+.card-header h3 {
+    margin-top: 0;
+    margin-bottom: 5px;
+    color: #B0855A;
+    font-size: 1.4em;
+}
+
+.card-info {
+    padding: 18px;
+}
+
+/* Status Tags */
+.status-tag {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 10px;
+    color: #4CAF50;
+    font-size: 0.9em;
+}
+
+.status-endangered {
+    color: #CC0000; /* Merah untuk Terancam Punah */
+}
+
+.card-info strong {
+    color: #4CAF50; /* Highlight label info */
+}
+
+.card-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: #4CAF50;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+    color: #6c757d;
+    font-size: 0.9em;
+    border-top: 1px solid #eee;
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+    .filters {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .filters select {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    .search-bar {
+        flex-direction: column;
+    }
+    .search-bar button {
+        width: 100%;
+    }
+}

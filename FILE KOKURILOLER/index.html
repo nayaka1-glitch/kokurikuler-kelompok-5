@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jejak Nusantara: Warisan Lokal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Jejak Nusantara: Ensiklopedia Warisan Takbenda</h1>
+        <p>Eksplorasi tradisi hidup dan budaya lokal Indonesia secara mendalam.</p>
+    </header>
+
+    <main>
+        <div class="controls-container">
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Cari Warisan (mis. Bakar Batu, Tumpeng, Toraja)...">
+                <button onclick="filterAndSearch()">Cari</button>
+            </div>
+            
+            <h3>Filter Lokalitas:</h3>
+            <div class="filters">
+                <label for="filterTipe">Tipe Warisan:</label>
+                <select id="filterTipe" onchange="filterAndSearch()">
+                    <option value="Semua">Semua Tipe</option>
+                    <option value="Ritual Adat">Ritual Adat</option>
+                    <option value="Seni Pertunjukan">Seni Pertunjukan</option>
+                    <option value="Kuliner Filosofis">Kuliner Filosofis</option>
+                </select>
+
+                <label for="filterProvinsi">Provinsi:</label>
+                <select id="filterProvinsi" onchange="updateKabupatenFilter()">
+                    <option value="Semua">Semua Provinsi</option>
+                    </select>
+                
+                <label for="filterKabupaten">Kabupaten/Kota:</label>
+                <select id="filterKabupaten" onchange="filterAndSearch()" disabled>
+                    <option value="Semua">Semua Kab/Kota</option>
+                    </select>
+            </div>
+        </div>
+        
+        <hr>
+
+        <div id="culture-list" class="culture-grid">
+            <p id="loading-message">Memuat warisan lokal...</p>
+        </div>
+        
+        <p id="no-results" style="display:none; text-align:center; color: #CC0000; font-weight: bold;">Tidak ada warisan yang ditemukan sesuai kriteria.</p>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Jejak Nusantara | Pelestarian Budaya Lokal</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
